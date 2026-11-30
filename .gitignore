@@ -1,0 +1,3 @@
+# Local spreadsheet templates and exports (may hold donor data; never commit)
+*.xlsx
+.DS_Store

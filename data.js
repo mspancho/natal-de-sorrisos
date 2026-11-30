@@ -27,16 +27,16 @@ window.NATAL_CONFIG = {
         pick any gift in the dropdown, and copy the entry.XXXXXX ids here so
         the site pre-selects the gift the donor clicked.                 */
   form: {
-    url: "",                           /* e.g. "https://docs.google.com/forms/d/e/1FAIpQL.../viewform" */
-    giftEntry: "",                     /* e.g. "entry.1234567890" (the Gift dropdown) */
-    amountEntry: ""                    /* e.g. "entry.2345678901" (the Amount question), optional */
+    url: "https://docs.google.com/forms/d/e/1FAIpQLScGb59qS-mwPySFXkt2CcP3502RLYulDXBIYYk-_JGtHNQQvg/viewform",
+    giftEntry: "entry.1142016360",     /* "Which gift did you cover?" dropdown */
+    amountEntry: "entry.687092714"     /* "Amount Sent (in USD$)" */
   },
 
   /* ---------- Live status (published Google Sheet tab, CSV) ----------
      Publish ONLY the "Status" tab of the form's response sheet
      (File > Share > Publish to web > Status > CSV) and paste the link.
      Columns: gift_id, claimed, quantity (quantity optional).            */
-  statusCsvUrl: "",
+  statusCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vR6u8wKhtrLj_p-U6sVI2Kfqy1obuY8522CoI2O0rLXTm8WBn7IoKbJclP4NRyDOYW6dt-wfsIcJuu3/pub?gid=97151192&single=true&output=csv",
   refreshSeconds: 60,
 
   /* ---------- Currency ----------
@@ -58,10 +58,12 @@ window.NATAL_CONFIG = {
     instagram: ""
   },
 
-  pricesCheckedOn: "2026-11-16",
+  pricesCheckedOn: "2026-11-16",         /* YYYY-MM-DD, shown in the price notes */
 
   /* ---------- Gifts ----------
      id          two-digit text, used in payment notes ("Natal de Sorrisos #04")
+     formLabel   the gift's option in the form dropdown, copied exactly
+                 (capitals included), so the form opens with it selected
      quantity    how many of this gift Casa Aura would like
      claimed     fallback count when no statusCsvUrl is set
      illustration  one of: truck, doll, kitchen, garage, dress, tractor,
@@ -71,6 +73,7 @@ window.NATAL_CONFIG = {
   gifts: [
     {
       id: "01",
+      formLabel: "Mix Ball Dump Truck",
       name: { en: "Mix Ball dump truck", pt: "Caminhão Mix Ball", es: "Camión volquete Mix Ball" },
       brand: "Calesita",
       ageMin: 2, ageMax: 3,
@@ -84,6 +87,7 @@ window.NATAL_CONFIG = {
     },
     {
       id: "02",
+      formLabel: "Miyo Baby Doll with Sounds and Accessories",
       name: { en: "Miyo baby doll with sounds and accessories", pt: "Boneca Miyo com som e acessórios", es: "Muñeca Miyo con sonidos y accesorios" },
       brand: "Cotiplás",
       ageMin: 3, ageMax: 5,
@@ -97,6 +101,7 @@ window.NATAL_CONFIG = {
     },
     {
       id: "03",
+      formLabel: "Classic 1601 Play Kitchen",
       name: { en: "Classic 1601 play kitchen", pt: "Cozinha Classic 1601", es: "Cocina de juguete Classic 1601" },
       brand: "Cotiplás",
       ageMin: 3, ageMax: 6,
@@ -110,6 +115,7 @@ window.NATAL_CONFIG = {
     },
     {
       id: "04",
+      formLabel: "Hot Wheels City Garage (HDR28)",
       name: { en: "Hot Wheels City garage (HDR28)", pt: "Garagem Hot Wheels City HDR28", es: "Garaje Hot Wheels City (HDR28)" },
       brand: "Mattel",
       ageMin: 4, ageMax: 8,
@@ -123,6 +129,7 @@ window.NATAL_CONFIG = {
     },
     {
       id: "05",
+      formLabel: "Barbie Fashionistas Doll (HYT88)",
       name: { en: "Barbie Fashionistas doll (HYT88)", pt: "Barbie Fashionistas HYT88", es: "Muñeca Barbie Fashionistas (HYT88)" },
       brand: "Mattel",
       ageMin: 5, ageMax: 9,
@@ -136,6 +143,7 @@ window.NATAL_CONFIG = {
     },
     {
       id: "06",
+      formLabel: "LEGO City Tractor, 204 pieces (60498)",
       name: { en: "LEGO City tractor, 204 pieces (60498)", pt: "LEGO City Trator 60498, 204 peças", es: "Tractor LEGO City, 204 piezas (60498)" },
       brand: "LEGO",
       ageMin: 6, ageMax: 10,
@@ -149,6 +157,7 @@ window.NATAL_CONFIG = {
     },
     {
       id: "07",
+      formLabel: "RX 100 XXVI Futsal Ball",
       name: { en: "RX 100 XXVI futsal ball", pt: "Bola Futsal RX 100 XXVI", es: "Balón de fútbol sala RX 100 XXVI" },
       brand: "Penalty",
       ageMin: 9, ageMax: 11,
@@ -162,6 +171,7 @@ window.NATAL_CONFIG = {
     },
     {
       id: "08",
+      formLabel: "Bluetooth Headphones (TAH1108BK/55)",
       name: { en: "Bluetooth headphones (TAH1108BK/55)", pt: "Headphone Bluetooth TAH1108BK/55", es: "Audífonos Bluetooth (TAH1108BK/55)" },
       brand: "Philips",
       ageMin: 12, ageMax: 16,
@@ -175,6 +185,7 @@ window.NATAL_CONFIG = {
     },
     {
       id: "09",
+      formLabel: "Pitt Hand-Lettering Pen Set, 6 pens",
       name: { en: "Pitt hand-lettering pen set, 6 pens", pt: "Estojo Pitt Hand Lettering, 6 canetas", es: "Estuche Pitt Hand Lettering, 6 rotuladores" },
       brand: "Faber-Castell",
       ageMin: 12, ageMax: 16,
@@ -188,6 +199,7 @@ window.NATAL_CONFIG = {
     },
     {
       id: "10",
+      formLabel: "Jenga Wooden Stacking Game",
       name: { en: "Jenga wooden stacking game", pt: "Jogo Jenga de madeira", es: "Juego Jenga de madera" },
       brand: "Hasbro",
       ageMin: 12, ageMax: 16,

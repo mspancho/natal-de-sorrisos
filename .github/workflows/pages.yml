@@ -27,10 +27,12 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Collect the site files (leaves out the README and repo settings)
+        run: rsync -a --exclude '.git' --exclude '.github' --exclude '_site' --exclude '.gitignore' --exclude 'README.md' ./ _site/
       - name: Upload the static files
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4

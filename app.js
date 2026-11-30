@@ -18,25 +18,25 @@
       "nav.gifts": "All gifts", "nav.how": "How a gift arrives", "nav.umeed": "Give to Umeed",
       "hero.lede": "Real Christmas gifts for the children and teens of Casa Aura in Belo Horizonte, Brazil.",
       "hero.body": "Every ornament on this tree is a real gift, chosen by Casa Aura's team for a child in cancer treatment. Pick an ornament, send the amount to Brown Umeed through Venmo or Zelle, and Umeed passes the full amount to Casa Aura, who buys and wraps the present.",
-      "hero.cta1": "See all ten gifts", "hero.cta2": "Give to Umeed",
+      "hero.cta1": "See all {count} gifts", "hero.cta2": "Give to Umeed",
       "tree.hint": "Hover over an ornament to see the gift. On a phone, tap.",
       "who.title": "Who's behind this",
       "who.aura": "A support house in Belo Horizonte, Brazil. Since 1998, Casa Aura has welcomed children and teens up to 17 who travel from across the country for cancer treatment, blood disorders, and transplants, together with the family members who stay by their side. Around 70 volunteers keep the house playful, with school support, outings, and celebrations like this one.",
       "who.umeed": "Umeed means hope in Hindi and Urdu. The student group raises funds and awareness for cancer patients in low- and middle-income countries, through benefit concerts, a fun run, and a day of giving, and sends the proceeds to partner organizations that cover treatment and hospital costs. This Christmas, Umeed collects the donations and transfers the full amount to Casa Aura.",
       "photo.caption": "Christmas at Casa Aura.",
-      "gifts.title": "All ten gifts",
-      "gifts.intro": "Ages 2 to 16. Prices come from the linked Brazilian stores on 16 November 2026, exclude shipping, and can change. Dollar amounts use today's exchange rate, rounded up.",
+      "gifts.title": "All {count} gifts",
+      "gifts.intro": "Ages {ageMin} to {ageMax}. Prices come from the linked Brazilian stores on {date}, exclude shipping, and can change. Dollar amounts use today's exchange rate, rounded up.",
       "how.title": "How a gift reaches a child",
       "how.s1t": "Pick an ornament", "how.s1": "Each one is a real gift with a price and an age range.",
-      "how.s2t": "Send the amount to Brown Umeed", "how.s2": "Venmo @brown_umeed or Zelle 786-266-2630. Put the gift number in the note.",
-      "how.s3t": "Confirm in the short form", "how.s3": "Tell us which gift you covered and whether you want to stay anonymous or share your name and a message with the family. The ornament lights up once you confirm.",
+      "how.s2t": "Send the amount to Brown Umeed", "how.s2": "Venmo @{venmo} or Zelle {zelle}. Put the gift number in the note.",
+      "how.s3t": "Confirm in the short form", "how.s3": "Tell us which gift you covered and whether you want to stay anonymous or share your name and a message with the family. The ornament lights up once Umeed sees your payment arrive.",
       "how.s4t": "Casa Aura does the shopping", "how.s4": "Umeed transfers the money to Casa Aura. The team in Belo Horizonte buys the gift, wraps the present, and hands the present to the child at the Christmas celebration.",
       "umeed.title": "Support treatment all year",
       "umeed.body": "Beyond Christmas, Brown Umeed covers treatment and hospital costs for low-income cancer patients in Brazil and India through partner organizations. A general donation goes wherever the need is greatest.",
       "umeed.amount": "Choose an amount", "umeed.other": "Other",
       "footer.joint": "Natal de Sorrisos is a joint campaign of Casa de Apoio Aura and Umeed at Brown University.",
       "footer.questions": "Questions? Write to", "footer.or": "or find Umeed on Instagram at",
-      "footer.prices": "Prices checked on 16 November 2026 at the linked stores, without shipping, and subject to change and availability. Please confirm the manufacturer's age rating before buying.",
+      "footer.prices": "Prices checked on {date} at the linked stores, without shipping, and subject to change and availability. Please confirm the manufacturer's age rating before buying.",
       progress: "{taken} of {total} gifts taken",
       gift: "Gift {id}", ages: "ages {a} to {b}",
       taken: "Taken", available: "Available",
@@ -51,13 +51,13 @@
       "modal.zelleHint": "In your bank app, send to this number and add the note.",
       "modal.copyNumber": "Copy number", "modal.copyNote": "Copy note", "modal.note": "Note",
       "modal.step2": "2. Confirm your gift",
-      "modal.step2body": "The form asks whether you would like to stay anonymous or share your name and a message with the family. The ornament lights up once you confirm.",
+      "modal.step2body": "The form asks whether you would like to stay anonymous or share your name and a message with the family. The ornament lights up once Umeed sees your payment arrive.",
       "modal.formBtn": "Open the confirmation form",
       "modal.formMissing": "The confirmation form is being set up. The button above opens an email to {email} with the gift number instead.",
       "modal.store": "See the product at {store}",
       "modal.fine": "If this gift is already taken when your donation arrives, Umeed and Casa Aura put the amount toward another gift or clothing for the children.",
       "modal.zelleGeneral": "Send with Zelle",
-      "umeed.zelleNote": "Brown Umeed donation",
+      "umeed.note": "Brown Umeed donation",
       copied: "Copied", "aria.close": "Close",
       "fx.live": "Dollar amounts use today's exchange rate (US$ 1 = R$ {rate}), rounded up to the next dollar.",
       "fx.fallback": "Dollar amounts use an approximate rate (US$ 1 = R$ {rate}), rounded up to the next dollar.",
@@ -71,25 +71,25 @@
       "nav.gifts": "Todos os presentes", "nav.how": "Como o presente chega", "nav.umeed": "Doar para a Umeed",
       "hero.lede": "Presentes de Natal de verdade para as crianças e adolescentes da Casa Aura, em Belo Horizonte.",
       "hero.body": "Cada enfeite desta árvore é um presente de verdade, escolhido pela equipe da Casa Aura para uma criança em tratamento contra o câncer. Escolha um enfeite, envie o valor para a Brown Umeed pelo Venmo ou Zelle, e a Umeed repassa o valor integral à Casa Aura, que compra e embrulha o presente.",
-      "hero.cta1": "Ver os dez presentes", "hero.cta2": "Doar para a Umeed",
+      "hero.cta1": "Ver os {count} presentes", "hero.cta2": "Doar para a Umeed",
       "tree.hint": "Passe o mouse sobre um enfeite para ver o presente. No celular, toque.",
       "who.title": "Quem está por trás",
       "who.aura": "Uma casa de apoio em Belo Horizonte. Desde 1998, a Casa Aura acolhe crianças e adolescentes de até 17 anos que vêm de todo o Brasil para tratamento de câncer, doenças hematológicas e transplantes, junto com os familiares que os acompanham. Cerca de 70 voluntários mantêm a casa alegre, com apoio escolar, passeios e celebrações como esta.",
       "who.umeed": "Umeed significa esperança em hindi e urdu. O grupo de estudantes arrecada fundos e conscientiza sobre o câncer em países de baixa e média renda, com concertos beneficentes, uma corrida e um dia de doações, e envia o valor arrecadado a organizações parceiras que cobrem custos de tratamento e hospitalares. Neste Natal, a Umeed recebe as doações e repassa o valor integral à Casa Aura.",
       "photo.caption": "Natal na Casa Aura.",
-      "gifts.title": "Os dez presentes",
-      "gifts.intro": "De 2 a 16 anos. Os preços foram consultados nas lojas brasileiras indicadas em 16 de novembro de 2026, não incluem frete e podem mudar. Os valores em dólar usam a cotação do dia, arredondados para cima.",
+      "gifts.title": "Os {count} presentes",
+      "gifts.intro": "De {ageMin} a {ageMax} anos. Os preços foram consultados nas lojas brasileiras indicadas em {date}, não incluem frete e podem mudar. Os valores em dólar usam a cotação do dia, arredondados para cima.",
       "how.title": "Como o presente chega até a criança",
       "how.s1t": "Escolha um enfeite", "how.s1": "Cada um é um presente real, com preço e faixa etária.",
-      "how.s2t": "Envie o valor para a Brown Umeed", "how.s2": "Venmo @brown_umeed ou Zelle 786-266-2630. Coloque o número do presente na mensagem.",
-      "how.s3t": "Confirme no formulário", "how.s3": "Diga qual presente você cobriu e se prefere ficar no anonimato ou compartilhar seu nome e uma mensagem com a família. O enfeite se acende assim que você confirma.",
+      "how.s2t": "Envie o valor para a Brown Umeed", "how.s2": "Venmo @{venmo} ou Zelle {zelle}. Coloque o número do presente na mensagem.",
+      "how.s3t": "Confirme no formulário", "how.s3": "Diga qual presente você cobriu e se prefere ficar no anonimato ou compartilhar seu nome e uma mensagem com a família. O enfeite se acende assim que a Umeed confirma o recebimento do pagamento.",
       "how.s4t": "A Casa Aura faz as compras", "how.s4": "A Umeed transfere o dinheiro para a Casa Aura. A equipe em Belo Horizonte compra o presente, embrulha e entrega à criança na festa de Natal.",
       "umeed.title": "Apoie o tratamento o ano inteiro",
       "umeed.body": "Além do Natal, a Brown Umeed cobre custos de tratamento e hospitalares de pacientes com câncer de baixa renda no Brasil e na Índia, por meio de organizações parceiras. Uma doação geral vai para onde a necessidade é maior.",
       "umeed.amount": "Escolha um valor", "umeed.other": "Outro",
       "footer.joint": "Natal de Sorrisos é uma campanha conjunta da Casa de Apoio Aura e da Umeed, da Brown University.",
       "footer.questions": "Dúvidas? Escreva para", "footer.or": "ou encontre a Umeed no Instagram em",
-      "footer.prices": "Valores consultados em 16 de novembro de 2026 nas lojas indicadas, sem frete, sujeitos a alterações e disponibilidade. Antes da compra, confirme a classificação etária indicada pelo fabricante.",
+      "footer.prices": "Valores consultados em {date} nas lojas indicadas, sem frete, sujeitos a alterações e disponibilidade. Antes da compra, confirme a classificação etária indicada pelo fabricante.",
       progress: "{taken} de {total} presentes garantidos",
       gift: "Presente {id}", ages: "{a} a {b} anos",
       taken: "Garantido", available: "Disponível",
@@ -104,13 +104,13 @@
       "modal.zelleHint": "No aplicativo do seu banco, envie para este número e inclua a mensagem.",
       "modal.copyNumber": "Copiar número", "modal.copyNote": "Copiar mensagem", "modal.note": "Mensagem",
       "modal.step2": "2. Confirme seu presente",
-      "modal.step2body": "O formulário pergunta se você prefere ficar no anonimato ou compartilhar seu nome e uma mensagem com a família. O enfeite se acende assim que você confirma.",
+      "modal.step2body": "O formulário pergunta se você prefere ficar no anonimato ou compartilhar seu nome e uma mensagem com a família. O enfeite se acende assim que a Umeed confirma o recebimento do pagamento.",
       "modal.formBtn": "Abrir o formulário de confirmação",
       "modal.formMissing": "O formulário de confirmação está sendo configurado. O botão acima abre um e-mail para {email} com o número do presente.",
       "modal.store": "Ver o produto na loja {store}",
       "modal.fine": "Se este presente já estiver garantido quando sua doação chegar, a Umeed e a Casa Aura usam o valor em outro presente ou em roupas para as crianças.",
       "modal.zelleGeneral": "Enviar pelo Zelle",
-      "umeed.zelleNote": "Doação Brown Umeed",
+      "umeed.note": "Doação Brown Umeed",
       copied: "Copiado", "aria.close": "Fechar",
       "fx.live": "Os valores em dólar usam a cotação do dia (US$ 1 = R$ {rate}), arredondados para cima.",
       "fx.fallback": "Os valores em dólar usam uma cotação aproximada (US$ 1 = R$ {rate}), arredondados para cima.",
@@ -124,25 +124,25 @@
       "nav.gifts": "Todos los regalos", "nav.how": "Cómo llega el regalo", "nav.umeed": "Donar a Umeed",
       "hero.lede": "Regalos de Navidad reales para los niños y adolescentes de Casa Aura, en Belo Horizonte, Brasil.",
       "hero.body": "Cada adorno de este árbol es un regalo real, elegido por el equipo de Casa Aura para un niño en tratamiento contra el cáncer. Elige un adorno, envía el monto a Brown Umeed por Venmo o Zelle, y Umeed entrega el monto completo a Casa Aura, que compra y envuelve el regalo.",
-      "hero.cta1": "Ver los diez regalos", "hero.cta2": "Donar a Umeed",
+      "hero.cta1": "Ver los {count} regalos", "hero.cta2": "Donar a Umeed",
       "tree.hint": "Pasa el cursor sobre un adorno para ver el regalo. En el celular, tócalo.",
       "who.title": "Quiénes están detrás",
       "who.aura": "Una casa de apoyo en Belo Horizonte, Brasil. Desde 1998, Casa Aura acoge a niños y adolescentes de hasta 17 años que viajan desde todo el país para recibir tratamiento contra el cáncer, enfermedades hematológicas y trasplantes, junto con los familiares que los acompañan. Unos 70 voluntarios mantienen la casa alegre, con apoyo escolar, paseos y celebraciones como esta.",
       "who.umeed": "Umeed significa esperanza en hindi y urdu. El grupo estudiantil recauda fondos y crea conciencia sobre el cáncer en países de ingresos bajos y medios, con conciertos benéficos, una carrera y un día de donaciones, y envía lo recaudado a organizaciones aliadas que cubren costos de tratamiento y hospitalarios. Esta Navidad, Umeed recibe las donaciones y transfiere el monto completo a Casa Aura.",
       "photo.caption": "Navidad en Casa Aura.",
-      "gifts.title": "Los diez regalos",
-      "gifts.intro": "De 2 a 16 años. Los precios provienen de las tiendas brasileñas enlazadas, consultados el 16 de noviembre de 2026, no incluyen envío y pueden cambiar. Los montos en dólares usan el tipo de cambio del día, redondeados hacia arriba.",
+      "gifts.title": "Los {count} regalos",
+      "gifts.intro": "De {ageMin} a {ageMax} años. Los precios provienen de las tiendas brasileñas enlazadas, consultados el {date}, no incluyen envío y pueden cambiar. Los montos en dólares usan el tipo de cambio del día, redondeados hacia arriba.",
       "how.title": "Cómo llega el regalo al niño",
       "how.s1t": "Elige un adorno", "how.s1": "Cada uno es un regalo real, con precio y rango de edad.",
-      "how.s2t": "Envía el monto a Brown Umeed", "how.s2": "Venmo @brown_umeed o Zelle 786-266-2630. Escribe el número del regalo en la nota.",
-      "how.s3t": "Confirma en el formulario", "how.s3": "Cuéntanos qué regalo cubriste y si prefieres permanecer en el anonimato o compartir tu nombre y un mensaje con la familia. El adorno se enciende en cuanto confirmas.",
+      "how.s2t": "Envía el monto a Brown Umeed", "how.s2": "Venmo @{venmo} o Zelle {zelle}. Escribe el número del regalo en la nota.",
+      "how.s3t": "Confirma en el formulario", "how.s3": "Cuéntanos qué regalo cubriste y si prefieres permanecer en el anonimato o compartir tu nombre y un mensaje con la familia. El adorno se enciende cuando Umeed confirma que recibió el pago.",
       "how.s4t": "Casa Aura hace las compras", "how.s4": "Umeed transfiere el dinero a Casa Aura. El equipo en Belo Horizonte compra el regalo, lo envuelve y lo entrega al niño en la celebración navideña.",
       "umeed.title": "Apoya el tratamiento todo el año",
       "umeed.body": "Más allá de la Navidad, Brown Umeed cubre costos de tratamiento y hospitalarios de pacientes con cáncer de bajos ingresos en Brasil e India, a través de organizaciones aliadas. Una donación general va adonde la necesidad es mayor.",
       "umeed.amount": "Elige un monto", "umeed.other": "Otro",
       "footer.joint": "Natal de Sorrisos es una campaña conjunta de Casa de Apoio Aura y Umeed, de Brown University.",
       "footer.questions": "¿Preguntas? Escribe a", "footer.or": "o encuentra a Umeed en Instagram en",
-      "footer.prices": "Precios consultados el 16 de noviembre de 2026 en las tiendas enlazadas, sin envío, sujetos a cambios y disponibilidad. Antes de comprar, confirma la clasificación por edad indicada por el fabricante.",
+      "footer.prices": "Precios consultados el {date} en las tiendas enlazadas, sin envío, sujetos a cambios y disponibilidad. Antes de comprar, confirma la clasificación por edad indicada por el fabricante.",
       progress: "{taken} de {total} regalos apadrinados",
       gift: "Regalo {id}", ages: "{a} a {b} años",
       taken: "Apadrinado", available: "Disponible",
@@ -157,13 +157,13 @@
       "modal.zelleHint": "En la app de tu banco, envía a este número e incluye la nota.",
       "modal.copyNumber": "Copiar número", "modal.copyNote": "Copiar nota", "modal.note": "Nota",
       "modal.step2": "2. Confirma tu regalo",
-      "modal.step2body": "El formulario pregunta si prefieres permanecer en el anonimato o compartir tu nombre y un mensaje con la familia. El adorno se enciende en cuanto confirmas.",
+      "modal.step2body": "El formulario pregunta si prefieres permanecer en el anonimato o compartir tu nombre y un mensaje con la familia. El adorno se enciende cuando Umeed confirma que recibió el pago.",
       "modal.formBtn": "Abrir el formulario de confirmación",
       "modal.formMissing": "El formulario de confirmación se está configurando. El botón de arriba abre un correo a {email} con el número del regalo.",
       "modal.store": "Ver el producto en {store}",
       "modal.fine": "Si este regalo ya está apadrinado cuando llegue tu donación, Umeed y Casa Aura destinan el monto a otro regalo o a ropa para los niños.",
       "modal.zelleGeneral": "Enviar con Zelle",
-      "umeed.zelleNote": "Donación Brown Umeed",
+      "umeed.note": "Donación Brown Umeed",
       copied: "Copiado", "aria.close": "Cerrar",
       "fx.live": "Los montos en dólares usan el tipo de cambio del día (US$ 1 = R$ {rate}), redondeados hacia arriba.",
       "fx.fallback": "Los montos en dólares usan un tipo de cambio aproximado (US$ 1 = R$ {rate}), redondeados hacia arriba.",
@@ -174,10 +174,34 @@
   const HTML_LANG = { en: "en", pt: "pt-BR", es: "es" };
   const LOCALE = { en: "en-US", pt: "pt-BR", es: "es-419" };
 
+  const DATE_LOCALE = { en: "en-GB", pt: "pt-BR", es: "es-419" };   /* en-GB gives "{date}" */
+
   let lang = "en";
+
+  /* Placeholders any string may use; every value comes from data.js. */
+  function fmtDate(iso) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ""));
+    if (!m) return String(iso || "");
+    return new Intl.DateTimeFormat(DATE_LOCALE[lang], { day: "numeric", month: "long", year: "numeric" })
+      .format(new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
+  }
+  function commonVars() {
+    const mins = cfg.gifts.map(g => Number(g.ageMin)).filter(isFinite);
+    const maxs = cfg.gifts.map(g => Number(g.ageMax)).filter(isFinite);
+    return {
+      count: cfg.gifts.length,
+      ageMin: mins.length ? Math.min.apply(null, mins) : "",
+      ageMax: maxs.length ? Math.max.apply(null, maxs) : "",
+      date: fmtDate(cfg.pricesCheckedOn),
+      venmo: cfg.venmo && cfg.venmo.username ? cfg.venmo.username.replace(/^@/, "") : "",
+      zelle: cfg.zelle ? (cfg.zelle.display || cfg.zelle.recipient || "") : ""
+    };
+  }
+
   function t(key, vars) {
     let s = (I18N[lang] && I18N[lang][key]) || I18N.en[key] || key;
-    if (vars) Object.keys(vars).forEach(k => { s = s.split("{" + k + "}").join(String(vars[k])); });
+    const all = Object.assign(commonVars(), vars);
+    Object.keys(all).forEach(k => { s = s.split("{" + k + "}").join(String(all[k])); });
     return s;
   }
 
@@ -229,7 +253,7 @@
   async function loadRate() {
     if (!cfg.fx.live) return;
     const sources = [
-      async () => { const r = await fetchWithTimeout("https://api.frankfurter.app/latest?from=USD&to=BRL", 5000); const j = await r.json(); return j.rates && j.rates.BRL; },
+      async () => { const r = await fetchWithTimeout("https://api.frankfurter.dev/v1/latest?base=USD&symbols=BRL", 5000); const j = await r.json(); return j.rates && j.rates.BRL; },
       async () => { const r = await fetchWithTimeout("https://open.er-api.com/v6/latest/USD", 5000); const j = await r.json(); return j.rates && j.rates.BRL; }
     ];
     for (const src of sources) {
@@ -598,10 +622,11 @@
   modal.addEventListener("click", e => { if (e.target === modal) modal.close(); });
 
   /* ---------------------------------------------------------- Umeed */
-  let umeedAmount = 25;
+  const UMEED_DEFAULT = 25;
+  let umeedAmount = UMEED_DEFAULT;
   function renderUmeed() {
     const venmo = $("#umeed-venmo");
-    if (hasVenmo()) { venmo.href = venmoUrl(umeedAmount, t("umeed.zelleNote")); venmo.hidden = false; } else { venmo.hidden = true; }
+    if (hasVenmo()) { venmo.href = venmoUrl(umeedAmount, t("umeed.note")); venmo.hidden = false; } else { venmo.hidden = true; }
     $("#umeed-zelle").hidden = !hasZelle();
   }
   $("#umeed-chips").addEventListener("click", e => {
@@ -614,14 +639,19 @@
     renderUmeed();
   });
   $("#umeed-custom").addEventListener("input", e => {
-    const v = Math.max(1, Math.floor(Number(e.target.value) || 0));
-    if (!v) return;
+    const v = Math.floor(Number(e.target.value) || 0);
     $$("#umeed-chips .chip").forEach(c => c.classList.remove("is-selected"));
-    e.target.closest(".chip").classList.add("is-selected");
-    umeedAmount = v;
+    if (v >= 1) {
+      e.target.closest(".chip").classList.add("is-selected");
+      umeedAmount = v;
+    } else {                                   /* cleared or invalid: back to the default amount */
+      const def = $('#umeed-chips .chip[data-amount="' + UMEED_DEFAULT + '"]');
+      if (def) def.classList.add("is-selected");
+      umeedAmount = UMEED_DEFAULT;
+    }
     renderUmeed();
   });
-  $("#umeed-zelle").addEventListener("click", () => openZelleModal(umeedAmount, t("umeed.zelleNote")));
+  $("#umeed-zelle").addEventListener("click", () => openZelleModal(umeedAmount, t("umeed.note")));
 
   /* ---------------------------------------------------------- render all */
   function renderAll() {
